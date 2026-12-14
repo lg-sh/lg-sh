@@ -1,6 +1,6 @@
 **@lg-sh on github** <br>
 
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](#)  @nukeopsresearch <br>
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](#)  *@nukeopsresearch* <br>
 [![Proton Mail](https://img.shields.io/badge/Proton%20Mail-6D4AFF?logo=protonmail&logoColor=fff)](#)  *inbox_lgsh@pm.me* <br>
 
 <hr>
